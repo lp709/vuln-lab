@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+
+    <meta charset="UTF-8">
+    <title>VulnLa</title>
+    <link rel="icon" type="img/x-icon" href="{{ url_for('static',filename='img/favicon.ico')}}">
+
+</head>
+
+<body>
+
+    <h1>Welcome to VulnLab</h1>
+
+    <h1>My Sybersecurity laboratory.</h1>
+
+    <h2>Registered Users</h2>
+
+    <ul>
+
+    {% for user in users %}
+    
+
+	<li>{{ user.id }} - {{ user.username }} ({{ user.role }}) </li>
+
+   {% endfor %}
+   
+   </ul>
+
+</body>
+
+</html>
